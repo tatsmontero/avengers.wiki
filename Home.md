@@ -3,5 +3,5 @@
 Hola mundo
 
 
-### Para mayor información }
+### Para mayor información 
 Escribir aquí
